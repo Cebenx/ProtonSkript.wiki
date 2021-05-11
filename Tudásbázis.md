@@ -1,1 +1,0 @@
-Üdvözöllek a ProtonSkript tudásbázisán!
